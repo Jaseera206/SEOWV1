@@ -1,0 +1,9 @@
+{
+  "name": "netlify-functions",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "dependencies": {
+    "lighthouse": "^12.8.2",
+    "chrome-launcher": "^1.2.1"
+  }
+}
